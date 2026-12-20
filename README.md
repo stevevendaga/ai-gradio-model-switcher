@@ -1,4 +1,4 @@
-# Switch between local and hosted chat models
+# AI model comparison with GPT and Llama
 
 A single streaming interface routes prompts to Llama or GPT through a model selector.
 
